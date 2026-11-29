@@ -7,21 +7,16 @@ Final-exam microservices for **20XW68 Distributed Enterprise Computing Lab**: an
 ```bash
 cd Finals
 python -m venv .venv && source .venv/bin/activate
-pip install fastapi uvicorn sqlalchemy groq requests python-dotenv
+pip install -r auth_service/requirements.txt python-dotenv groq requests
 cp .env.example .env      # then fill in your own keys
+./start.sh                # starts the auth and library services
 ```
 
-`.env` is git-ignored. Never commit it.
+`.env` keys (used only by the scripts in `llms/`):
 
-| Variable | Used by | Get it from |
-|---|---|---|
-| `GROQ_API_KEY` | `llms/groq_chat.py`, `llms/groq_client.ipynb` | https://console.groq.com/keys |
-| `HF_API_TOKEN` | `llms/hf.py` | https://huggingface.co/settings/tokens |
+| Variable | Used by |
+|---|---|
+| `GROQ_API_KEY` | `llms/groq_chat.py`, `llms/groq_client.ipynb` |
+| `HF_API_TOKEN` | `llms/hf.py` |
 
-## Run
-
-```bash
-bash start.sh
-```
-
-SQLite databases are created at runtime and are not committed.
+`.env` is git-ignored; never commit real keys. SQLite databases are created at runtime.
