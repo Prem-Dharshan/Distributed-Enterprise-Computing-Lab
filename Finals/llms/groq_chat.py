@@ -1,5 +1,8 @@
 from groq import Groq
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 prompt = """
 I want to build a microservice in FastAPI in a very lightweight way:

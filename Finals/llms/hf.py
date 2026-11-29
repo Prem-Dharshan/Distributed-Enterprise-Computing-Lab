@@ -32,6 +32,9 @@ The response must conatin the full code of the project, including all files and 
 """
 
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 YOUR_HF_API_TOKEN = os.environ["HF_API_TOKEN"]
 
 API_URL = "https://api-inference.huggingface.co/models/meta-llama/Meta-Llama-3-8B-Instruct"
