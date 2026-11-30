@@ -1,6 +1,6 @@
 # Finals
 
-Final-exam microservices for **20XW68 Distributed Enterprise Computing Lab**: an auth service and a library service (FastAPI + SQLite), plus Groq and Hugging Face LLM helper scripts.
+Final-exam microservices: an auth service and a library service (FastAPI + SQLite), plus Groq and Hugging Face LLM helper scripts.
 
 ## Setup
 
