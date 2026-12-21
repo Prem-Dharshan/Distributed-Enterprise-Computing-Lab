@@ -16,7 +16,7 @@ All code in this repository was written and developed by the author, except the 
 
 ### Contributor credit
 
-@aparna2004 (Aparna Sathyamurthi Thambu) contributed the “Add transactions” changes to **TheTollApp** (`TheTollApp/TheTollApp/apis/`, `static/css/styles.css`, `templates/admin.html`, `templates/dashboard.html`), merged via pull request #1. Thank you. Those changes remain hers; the author's copyright claim above covers the rest of the repository only.
+@aparna2004 (Aparna Sathyamurthi Thambu) contributed the “Add transactions” changes to the toll app (`08_toll_app/TheTollApp/apis/`, `static/css/styles.css`, `templates/admin/admin.html`, `templates/user/dashboard.html`), merged via pull request #1. Thank you. Those changes remain hers; the author's copyright claim above covers the rest of the repository only.
 
 ## Third-party material
 
