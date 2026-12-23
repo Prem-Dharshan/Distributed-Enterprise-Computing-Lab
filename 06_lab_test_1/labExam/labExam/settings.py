@@ -1,9 +1,15 @@
 from pathlib import Path
+import os
+
+from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+# Secrets are read from a .env file next to manage.py (copy .env.example).
+load_dotenv(BASE_DIR / ".env")
 
-SECRET_KEY = 'django-insecure-ls$f$(asy@#m5pv@g7dvhyy-1vd(&#kse754^&48vv!#bg@(%1'
+
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "django-insecure-dev-only-set-DJANGO_SECRET_KEY-in-.env")
 
 DEBUG = True
 

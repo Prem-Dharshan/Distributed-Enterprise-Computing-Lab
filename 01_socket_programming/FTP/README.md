@@ -6,9 +6,9 @@ To run the complete system that includes the main FTP server (`ftp_server.py`), 
 
 ### **1. Set Up the Environment**
 
-Before running the servers and client, ensure you have the `.env` file correctly configured with the appropriate values. This file will contain all the necessary environment variables like FTP server credentials, port numbers, and storage server configurations.
+Before running the servers and client, copy [`.env.example`](.env.example) to `.env` (gitignored) and fill it in with the appropriate values. This file will contain all the necessary environment variables like FTP server credentials, port numbers, and storage server configurations.
 
-- **Check that `.env` file is in the root of your project directory** and contains correct values for the following:
+- **Keep `.env` in this folder** and make sure it has correct values for the following:
   - `FTP_USER`, `FTP_PASSWORD`, `FTP_PORT`, `FTP_SERVER_DIR` for the main FTP server.
   - `FTP_SERVER`, `FTP_USER1`, `FTP_PASSWORD1`, `FTP_PORT1` for the first data storage server.
   - `FTP_USER2`, `FTP_PASSWORD2`, `FTP_PORT2` for the second data storage server.

@@ -12,4 +12,4 @@ A Django web app for toll payments: users register a car, keep a balance and pay
 
 ## Run
 
-- `pip install django`, then in `TheTollApp/`: `python manage.py migrate` and `python manage.py runserver`.
+- `pip install django python-dotenv`, then in `TheTollApp/`: copy `.env.example` to `.env`, `python manage.py migrate` and `python manage.py runserver`.

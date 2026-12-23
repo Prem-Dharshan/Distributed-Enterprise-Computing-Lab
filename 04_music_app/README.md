@@ -16,4 +16,4 @@ A Django music site styled after Spotify: sign-up, login, search and profile pag
 
 ## Run
 
-- `pip install -r requirements.txt`, `python manage.py migrate`, `python manage.py runserver`.
+- `pip install -r requirements.txt`, copy `.env.example` to `.env` and set `RAPIDAPI_KEY`, `python manage.py migrate`, `python manage.py runserver`.

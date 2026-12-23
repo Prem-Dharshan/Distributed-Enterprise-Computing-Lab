@@ -28,4 +28,4 @@ Create a CRUD application for stage events that have many shows, where tickets c
 
 ## Run
 
-- `pip install -r ticket_booking/requirements.txt`, then in `ticket_booking/`: `python manage.py migrate` and `python manage.py runserver`.
+- `pip install -r ticket_booking/requirements.txt`, then in `ticket_booking/`: copy `.env.example` to `.env`, `python manage.py migrate` and `python manage.py runserver`.

@@ -8,4 +8,4 @@ A Django to-do app with authentication, a dashboard and profile pages.
 
 ## Run
 
-- `pip install django`, then in `todoApp/`: `python manage.py migrate` and `python manage.py runserver`.
+- `pip install django python-dotenv`, then in `todoApp/`: copy `.env.example` to `.env`, `python manage.py migrate` and `python manage.py runserver`.

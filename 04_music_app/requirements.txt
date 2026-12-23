@@ -25,3 +25,4 @@ sqlparse
 urllib3
 websockets
 whitenoise
+python-dotenv

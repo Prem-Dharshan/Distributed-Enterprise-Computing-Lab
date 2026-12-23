@@ -12,4 +12,4 @@ A Django to-do application written in the first lab test: sign-up and sign-in, a
 
 ## Run
 
-- `pip install django`, then in `labExam/`: `python manage.py migrate` and `python manage.py runserver`.
+- `pip install django python-dotenv`, then in `labExam/`: copy `.env.example` to `.env`, `python manage.py migrate` and `python manage.py runserver`.

@@ -161,3 +161,6 @@ cython_debug/
 
 */node_modules/
 node_modules/
+
+# Local secrets (each project keeps a .env.example)
+.env

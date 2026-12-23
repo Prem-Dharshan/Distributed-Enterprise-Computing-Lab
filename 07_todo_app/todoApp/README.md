@@ -8,7 +8,7 @@ source .venv/bin/activate  # On Windows use `.venv\Scripts\activate`
 
 ### 2. Install Django  
 ```sh
-pip install django
+pip install django python-dotenv
 ```
 
 ### 3. Create a Django project  
